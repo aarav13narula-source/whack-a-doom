@@ -27,7 +27,7 @@ body{
     justify-content: center;
     padding: 20px;
     width: 100vw; 
-    height: 100vh
+    height: 100vh;
 
 }
 
@@ -124,13 +124,13 @@ button{
 
 }
 
-.button:hover{
+button:hover{
     background-color: #66ff4d;
 
 }
 
-.button:active{
-    transform: translateY(px);
+button:active{
+    transform: translateY(4px);
     box-shadow: 0 2px 0 #1b6e0d
 }
 #game-screen{
@@ -200,7 +200,7 @@ button{
     width: 78%;
     height: 78%;
     object-fit: contain;
-    image-rendering: pixelated;;
+    image-rendering: pixelated;
     transition: bottom 0.13s ease-out;
     pointer-events: none;
 }

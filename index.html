@@ -12,21 +12,22 @@
             <h1 class="title">WHACK-A-DOOM</h1>
             <p class= "subtitle">Whack a mole, but the mole is..... DOOM!</p>
             <div class= "legend">
-            <div class= "legend-item">
-                <img src= "assets/doombot.png" alt= "Doombot" />
-                <span>+10</span>
+                <div class= "legend-item">
+                    <img src= "assets/doombot.png" alt= "Doombot" />
+                    <span>+10</span>
+                </div>
+                <div class="legend-item">
+                    <img src="assets/doom-boss.gif" alt= "Doom Boss" />
+                    <span>+30</span>
+                </div>
+                <div class= "legend-item danger">
+                    <img src= "assets/trap.png" alt="Bomb" />
+                    <span>-20</span>
+                </div>
             </div>
-            <div class="legend-item">
-                <img src="assets/doom-boss.gif" alt= "Doom Boss" />
-                <span>+30</span>
-            </div>
-            <div class= "legend-item danger">
-                <img src= "assets/trap.png" alt="Bonb" />
-                <span>-20</span>
-            </div>
+            <p class= "high-score-badge"> BEST SCORE: <span id= "start-high-score"> 0 </span></p>
+            <button id="start-btn">START GAME</button>
         </div>
-        <p class= "high-score-badge"> BEST SCORE: <span id= "start-high-score"> 0 </span></p>
-        <button id="start-btn">START GAME</button>
     </div>
 
     <div id= "game-screen" class= "screen hidden">
@@ -35,6 +36,11 @@
             <span>BEST: <span id= "game-high-score">0</span></span>
             <button id= "mute-btn" class=" mini-btn"> Sound: ON </button>
         </div>
+        <div class= "hud">
+        <div class= "hud-box">SCORE: <span id= "score">0</span></div>
+        <div class= "hud-box combo-box"> COMBO: <span id= "combo">x1</span></div>
+        <div class= "hud-box">TIME: <span id= "time">30</span>s</div>
+    </div>
     </div>
 
     <div id= "game-over-screen" class= "screen hidden">
@@ -46,11 +52,7 @@
             <button id= "restart-btn">PLAY AGAIN</button>
         </div>
     </div>
-    <div class= "hud">
-        <div class= "hud-box">SCORE: <span id= "score">0</span></div>
-        <div class= "hud-box combo-box"> COMBO: <span id= "combo">x1</span></div>
-        <div class= "hud-box">TIME: <span id= "time">30</span>s</div>
-    </div>
+    
     <script src= "script.js"></script>
 </body>
 </html>

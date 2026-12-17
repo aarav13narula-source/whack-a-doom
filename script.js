@@ -215,8 +215,8 @@ function whack(hole){
     const gained = basePoints * multiplier;
     score+= gained;
     comboEl.textContent = `x${multiplier}`;
-    playSound(type)
-    ;holeclassList.add('hit-good');
+    playSound(type);
+    holeclassList.add('hit-good');
     showFloatingText(hole, `+${gained}`, type === 'boss' ? 'boss' : 'good');
     setTimeout(() => hole.classList.remove('hit-good'), 150);
     }
