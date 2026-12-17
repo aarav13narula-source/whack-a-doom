@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHACK-A-DOOM</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="start-screen" class="screen">
+        <div class= "start-content">
+            <h1 class=" "title">WHACK-A-DOOM</h1>
+            <p class= "subtitle">Whack a mole, but the mole is..... DOOM!</p>
+            <div clss= "legend-item">
+                <img src= "assets/doombot.png" alt= "Doombot" />
+                <spam>+10</spam>
+            </div>
+            <div class="legend-item">
+                <img src="assets/doom-boss.gif" alt= "Doom Boss" />
+                <span>+30</span>
+            </div>
+        </div>
+        <p class= "high-score-badge"> BEST SCORE: <span id= "start-high-score:"> 0 </span></p>
+        <button id=" start-btn">START GAME</button>
+    </div>
+
+    <div id= "game-screen" class= "grid">
+        <div id= "grid" class= "grid"></div>
+        <div class= "hud-footer">
+            <span>BEST: <span id= "game-high-score">0</span></span>
+            <button id= "mute-btn" class=" mini-btn"> Sound: ON </button>
+        </div>
+    </div>
+
+    <div id= "game-over-screen" class= "screen hidden">
+        <div class= "modal-card">
+            <h2 class= " title game-over-little">TIMESS UPP!!!</h2>
+            <p id=" new record" class= "new-record hidden">NEW HIGH SCORE! </p>
+            <p class= "final-score">SCORE: <span id="final-score">0</span></p>
+            <p class= "best-score">BEST SCORE: <span id="final-high-score">0</span></p>
+            <button id= "restart-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script src= "script.js"></script>
+</body>
+</html>
